@@ -71,8 +71,6 @@ And once permission is granted and the waiting period is over, you don't even ne
 - **Bootloader unlock over OTG** — unlock a connected phone without a computer
 - **Update checker** — get told when a new version drops
 - **One-tap log export** — something went wrong? Share the debug log in one tap
-- **Telegram button** in the header, straight to the [HizruModules](https://t.me/HizruModules) channel
-- Interface in English, Russian, Ukrainian and Chinese
 - Optional HTTP proxy support for sign-in and application requests
 
 ---
